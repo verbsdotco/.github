@@ -55,6 +55,6 @@ Our first plugin on wordpress.org is [Simple Alt Text Generator](https://wordpre
 
 ## The team
 
-Plugins are published by Some Tech Work. Built by [Vineet Talwar](https://github.com/vineettalwar) and [Durgesh](https://github.com/durgesh25).
+Plugins are published by Some Tech Work.
 
 To get in touch, visit [sometech.work](https://sometech.work).
