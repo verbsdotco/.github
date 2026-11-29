@@ -21,9 +21,9 @@ Each plugin does one job, and you can usually say that job in one word: find, fi
 - Every release passes WordPress Plugin Check and the full WordPress coding standards with zero errors.
 - Uninstall removes your data only if you ask it to.
 
-## Where to get them
+## Launch
 
-We are getting the plugins ready for wordpress.org. The code here stays private until each one is released.
+Verbs has not launched yet. We are getting the first plugins ready for wordpress.org, and the code here stays private until then.
 
 ## The team
 
